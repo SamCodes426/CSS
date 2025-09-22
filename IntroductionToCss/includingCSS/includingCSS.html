@@ -1,0 +1,43 @@
+<!-- ======================================= METHODS FOR INCLUDING CSS ======================================= -->
+
+    INLINE      [                      ]
+                [    NOT RECOMMENDED   ]
+    INTERNAL    [                      ]
+
+
+    EXTERNAL    [   BEST PRACTISE    ]
+
+
+
+    
+<!-- INLINE CSS -->
+
+ <h1 style="color: blue;"> WELCOME ABOARD! </h1>    <!-- applying styles to individual elements -->
+ 
+
+
+<!-- INTERNAL CSS -->
+
+<head>
+    <title>Document</title>
+    <style>
+        h1{
+            font-size: 20px;
+            color: orange;
+        }
+        
+        p{
+            color: greenyellow;
+            font-size: small;
+        }
+    </style>
+</head>
+
+
+<!-- EXTERNAL CSS -->
+
+<head>
+     
+    <link rel="stylesheet" href="app.css">     <!-- here another file is being referenced in the href part -->
+
+</head>
